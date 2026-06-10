@@ -48,7 +48,7 @@
     "unocss": "^0.57.2",
     "unplugin-auto-import": "^0.16.7",
     "unplugin-vue-components": "^0.25.2",
-    "vite": "^4.4.5",
+    "vite": "^6.4.2",
     "vue-eslint-parser": "^9.3.2"
   }
 }
